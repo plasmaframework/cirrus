@@ -2,7 +2,7 @@
 
 A weather app built with [Plasma](https://github.com/plasmaframework/plasma) in [Blood](https://blood-lang.org/). Compare forecasts across 20 cities, browse 20 years of Sydney weather and keep a journal in SQLite. The first forecast comes from a saved snapshot. Even the weather can be reproducible.
 
-> **Early pre-alpha.** Plasma and Blood are experimental. [Blood documents gaps in ownership checking and unaudited cryptography and TLS](https://github.com/anomalyco/blood/blob/v0.0.19/.github/SECURITY.md). Keep the app on a trusted machine and use disposable data. Anyone who can reach the server can read and edit the journal.
+> **Early pre-alpha.** Plasma and Blood are experimental. [Blood documents gaps in ownership checking and unaudited cryptography and TLS](https://github.com/anomalyco/blood/blob/v0.0.19/.github/SECURITY.md). The shared journal has no sign-in. Use sample notes on a trusted network.
 
 ![Sydney forecast and the harbour at sunset](https://raw.githubusercontent.com/plasmaframework/plasma/5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b/tutorial/screens/sydney.jpg)
 

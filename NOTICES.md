@@ -6,4 +6,6 @@ The [package lock](package.lock) pins [Plasma](https://github.com/plasmaframewor
 
 Weather data by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [data notes](data/README.md) describe changes, the ERA5 source and the Copernicus Climate Change Service credits. Preserve the attribution and identify any further changes. Live requests are subject to [Open-Meteo’s terms](https://open-meteo.com/en/terms).
 
+The [offline tutorial](public/tutorial.html) embeds Space Grotesk and DM Mono under the SIL Open Font License 1.1. Its **Licences** link includes both notices.
+
 The Plasma branding, generated Sydney Harbour illustration and tutorial screenshots are included to demonstrate Cirrus. They are separate from the MIT grant for code. Check permission before reusing them in another product or supply your own artwork. See [Plasma’s notices](https://github.com/plasmaframework/plasma/blob/main/NOTICES.md).
