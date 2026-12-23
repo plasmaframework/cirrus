@@ -4,7 +4,7 @@ A weather app built with [Plasma](https://github.com/plasmaframework/plasma) in 
 
 > **Early pre-alpha.** Plasma and Blood are experimental. [Blood documents gaps in ownership checking and unaudited cryptography and TLS](https://github.com/anomalyco/blood/blob/v0.0.19/.github/SECURITY.md). Keep the app on a trusted machine and use disposable data. Anyone who can reach the server can read and edit the journal.
 
-![Sydney forecast and the harbour at sunset](https://raw.githubusercontent.com/plasmaframework/plasma/7688973e48dce4d420ec4af177353b9ac12cdc27/tutorial/screens/sydney.jpg)
+![Sydney forecast and the harbour at sunset](https://raw.githubusercontent.com/plasmaframework/plasma/5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b/tutorial/screens/sydney.jpg)
 
 ## Run it
 
@@ -32,6 +32,10 @@ To build it yourself, run `plasma new lessons --weather --lesson 1` in a fresh d
 - [Routes and actions](cirrus/controller.blood) serve the page, data and journal requests.
 - [Forecasts](cirrus/forecast.blood) use the Plasma HTTP client with live and offline providers.
 - [History](cirrus/archive.blood) and [journal entries](cirrus/notes.blood) use bound SQLite queries.
+
+## Working with a coding agent
+
+Open this repository and ask your agent to read [AGENTS.md](AGENTS.md). The included [routes and forms](.agents/skills/plasma-routes/SKILL.md) and [HTTP and SQLite](.agents/skills/plasma-data/SKILL.md) skills can help with a change to the app. Start the first test with saved forecasts and a temporary `WEATHER_DB`. Use [plasma-start](.agents/skills/plasma-start/SKILL.md) to set up the CLI or start a separate project.
 
 ## Settings
 

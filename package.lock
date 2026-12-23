@@ -25,8 +25,8 @@ Lock {
       name: "plasma"
       url: "https://github.com/plasmaframework/plasma.git"
       version: "0.1.0"
-      commit: "7688973e48dce4d420ec4af177353b9ac12cdc27"
-      hash: "blake3:6abe71b67210a397c58237b26af111f0ae2e97d06a8928323633efaaa42b8ac9"
+      commit: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
+      hash: "blake3:6b66f8d73f4c7cee88eb6d291d4a2a19a588b8a9479d937ae0445566eff37a30"
       path: "runtime"
       deps: ["http"]
       caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler, .Stdio]
@@ -35,7 +35,7 @@ Lock {
       name: "plasma.client"
       url: "https://github.com/plasmaframework/plasma.git"
       version: "0.1.0"
-      commit: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+      commit: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
       hash: "blake3:90001cb2234e7c535af0ba41adc895ba0f89b7412861ed49f62391ba356d73b6"
       path: "client"
       deps: ["http"]
@@ -45,7 +45,7 @@ Lock {
       name: "plasma.sqlite"
       url: "https://github.com/plasmaframework/plasma.git"
       version: "0.1.0"
-      commit: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+      commit: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
       hash: "blake3:3d6c945d11e47e8765ecaa8355008283f235fbb2371c197ed3b6d420ca4c975d"
       path: "sqlite"
       deps: ["bsqlite"]

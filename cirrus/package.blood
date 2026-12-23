@@ -6,7 +6,7 @@ Package {
             name: "plasma"
             source: .Git {
                 url: "https://github.com/plasmaframework/plasma.git"
-                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                rev: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
                 path: "runtime"
             }
             caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler, .Stdio]
@@ -15,7 +15,7 @@ Package {
             name: "plasma.client"
             source: .Git {
                 url: "https://github.com/plasmaframework/plasma.git"
-                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                rev: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
                 path: "client"
             }
             caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler]
@@ -24,7 +24,7 @@ Package {
             name: "plasma.sqlite"
             source: .Git {
                 url: "https://github.com/plasmaframework/plasma.git"
-                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                rev: "5a56abf6e988f7bd9c1f3255c87cf56e88ba3d7b"
                 path: "sqlite"
             }
             caps: [.Clock, .Fs, .Stdio]
