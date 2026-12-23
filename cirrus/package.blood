@@ -1,0 +1,33 @@
+Package {
+    name: "cirrus"
+    entry: "cirrus.main"
+    deps: [
+        Dep {
+            name: "plasma"
+            source: .Git {
+                url: "https://github.com/plasmaframework/plasma.git"
+                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                path: "runtime"
+            }
+            caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler, .Stdio]
+        }
+        Dep {
+            name: "plasma.client"
+            source: .Git {
+                url: "https://github.com/plasmaframework/plasma.git"
+                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                path: "client"
+            }
+            caps: [.Clock, .Fs, .Net, .Process, .Random, .Scheduler]
+        }
+        Dep {
+            name: "plasma.sqlite"
+            source: .Git {
+                url: "https://github.com/plasmaframework/plasma.git"
+                rev: "7688973e48dce4d420ec4af177353b9ac12cdc27"
+                path: "sqlite"
+            }
+            caps: [.Clock, .Fs, .Stdio]
+        }
+    ]
+}
